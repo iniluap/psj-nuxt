@@ -20,8 +20,20 @@
   definePageMeta({
     layout: 'blog-article'
   });
-  useHead({
-    title: `${article.value.title}`
+  useSeoMeta({
+    title: () => article.value?.title,
+    ogTitle: () => article.value?.title,
+    description: () => article.value?.description,
+    ogDescription: () => article.value?.description,
+    ogUrl: () => `https://paulina.s-j.me/${cleanPath}`,
+    ogType: 'article',
+    ogImage: {
+      width: 1200,
+      height: 630,
+      alt: '',
+      type: 'image/png',
+      url: 'https://paulina.s-j.me/linkedin-og-image.png'
+    }
   });
 </script>
 
