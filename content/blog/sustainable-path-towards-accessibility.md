@@ -1,8 +1,6 @@
 ---
 title: Scaling for a sustainable path towards accessibility
-description:
-  How layers of automations and processes can help making complex application
-  accessible.
+description: How layers of automations and processes can help making a complex application accessible over time.
 date: 2026-10-26
 minRead: 11
 articleIndex: 0
